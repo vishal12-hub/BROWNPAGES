@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YOUR BRAND — Primary Keyword + Benefit</title>
+  <meta name="description" content="Write a clear 1–2 line description. Include your main keyword naturally. Example: Learn how to do SEO with simple guides and tools." />
+  <link rel="canonical" href="https://YOUR-DOMAIN.com/" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="YOUR BRAND — Primary Keyword + Benefit" />
+  <meta property="og:description" content="Same as meta description, slightly improved for social." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Schema: Organization + Website -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "name":"YOUR BRAND",
+        "url":"https://YOUR-DOMAIN.com/",
+        "logo":"https://YOUR-DOMAIN.com/logo.png"
+      },
+      {
+        "@type":"WebSite",
+        "name":"YOUR BRAND",
+        "url":"https://YOUR-DOMAIN.com/",
+        "potentialAction":{
+          "@type":"SearchAction",
+          "target":"https://YOUR-DOMAIN.com/?q={search_term_string}",
+          "query-input":"required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <strong>YOUR BRAND</strong>
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Primary keyword-focused headline (H1)</h1>
+    <p><small>Tip: Keep one main topic per page. Use the keyword in the title + H1 naturally.</small></p>
+
+    <div class="card">
+      <h2>What you offer (H2)</h2>
+      <p>
+        Write 3–5 lines about your product/service. Add internal links to help Google crawl.
+        Example: Read <a href="/about.html">about us</a> or <a href="/contact.html">contact</a>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Start here (H2)</h2>
+      <ul>
+        <li>Add a custom domain (optional but recommended)</li>
+        <li>Verify in Google Search Console</li>
+        <li>Submit <code>/sitemap.xml</code></li>
+        <li>Publish 3 pages targeting 3 keywords</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Example keywords to target</h2>
+      <p>Replace with your niche:</p>
+      <ul>
+        <li>“best ____ for ____”</li>
+        <li>“how to ____”</li>
+        <li>“____ pricing”</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © <span id="y"></span> YOUR BRAND • <a href="/robots.txt">robots.txt</a> • <a href="/sitemap.xml">sitemap.xml</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
